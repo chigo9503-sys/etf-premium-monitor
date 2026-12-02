@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-01",
-  "push_count": 1,
-  "pushed_by_target": {
-    "sz159866": 1
-  },
+  "date": "2026-12-02",
+  "push_count": 0,
+  "pushed_by_target": {},
   "targets": {
     "sh204001": {
       "high_1": false,
@@ -22,5 +20,5 @@
       "premium_2": false
     }
   },
-  "updated": "2026-12-01 14:55:22"
+  "updated": "2026-12-02 09:30:43"
 }

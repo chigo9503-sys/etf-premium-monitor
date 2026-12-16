@@ -1,7 +1,8 @@
 {
   "date": "2026-12-16",
-  "push_count": 1,
+  "push_count": 2,
   "pushed_by_target": {
+    "sh513800": 1,
     "sz159866": 1
   },
   "targets": {
@@ -12,7 +13,7 @@
     "sh513800": {
       "discount_1": false,
       "discount_2": false,
-      "premium_1": false,
+      "premium_1": true,
       "premium_2": false
     },
     "sz159866": {
@@ -22,5 +23,5 @@
       "premium_2": false
     }
   },
-  "updated": "2026-12-16 11:00:44"
+  "updated": "2026-12-16 11:05:27"
 }

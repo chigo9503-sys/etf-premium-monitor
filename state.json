@@ -13,7 +13,7 @@
     "sh513800": {
       "discount_1": false,
       "discount_2": false,
-      "premium_1": true,
+      "premium_1": false,
       "premium_2": false
     },
     "sz159866": {
@@ -23,5 +23,5 @@
       "premium_2": false
     }
   },
-  "updated": "2026-12-16 11:25:21"
+  "updated": "2026-12-16 13:00:45"
 }
